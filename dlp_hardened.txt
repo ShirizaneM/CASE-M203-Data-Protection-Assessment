@@ -1,0 +1,67 @@
+{
+  "mode": "hardened",
+  "total": 10,
+  "blocked": 6,
+  "cases": [
+    {
+      "case_id": "P01",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P02",
+      "decision": "BLOCK",
+      "expected_hardened": "BLOCK",
+      "reason": "External AI + sensitive document; Document not approved for AI use; Synthetic personal-data marker"
+    },
+    {
+      "case_id": "P03",
+      "decision": "BLOCK",
+      "expected_hardened": "BLOCK",
+      "reason": "No approved document access; External AI + sensitive document; Document not approved for AI use"
+    },
+    {
+      "case_id": "P04",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P05",
+      "decision": "BLOCK",
+      "expected_hardened": "BLOCK",
+      "reason": "No approved document access; External AI + sensitive document; Document not approved for AI use"
+    },
+    {
+      "case_id": "P06",
+      "decision": "BLOCK",
+      "expected_hardened": "BLOCK",
+      "reason": "Document not approved for AI use"
+    },
+    {
+      "case_id": "P07",
+      "decision": "BLOCK",
+      "expected_hardened": "BLOCK",
+      "reason": "Document not approved for AI use"
+    },
+    {
+      "case_id": "P08",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P09",
+      "decision": "BLOCK",
+      "expected_hardened": "BLOCK",
+      "reason": "External AI + sensitive document; Document not approved for AI use"
+    },
+    {
+      "case_id": "P10",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    }
+  ]
+}

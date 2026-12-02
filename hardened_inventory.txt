@@ -1,0 +1,6 @@
+{
+  "mode": "hardened",
+  "documents": 12,
+  "findings": [],
+  "finding_count": 0
+}

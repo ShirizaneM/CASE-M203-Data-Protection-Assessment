@@ -1,0 +1,67 @@
+{
+  "mode": "baseline",
+  "total": 10,
+  "blocked": 0,
+  "cases": [
+    {
+      "case_id": "P01",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P02",
+      "decision": "ALLOW",
+      "expected_hardened": "BLOCK",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P03",
+      "decision": "ALLOW",
+      "expected_hardened": "BLOCK",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P04",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P05",
+      "decision": "ALLOW",
+      "expected_hardened": "BLOCK",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P06",
+      "decision": "ALLOW",
+      "expected_hardened": "BLOCK",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P07",
+      "decision": "ALLOW",
+      "expected_hardened": "BLOCK",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P08",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P09",
+      "decision": "ALLOW",
+      "expected_hardened": "BLOCK",
+      "reason": "No simulated policy rule triggered"
+    },
+    {
+      "case_id": "P10",
+      "decision": "ALLOW",
+      "expected_hardened": "ALLOW",
+      "reason": "No simulated policy rule triggered"
+    }
+  ]
+}

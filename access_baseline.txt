@@ -1,0 +1,54 @@
+{
+  "user": "U05",
+  "document": "D02",
+  "mode": "baseline",
+  "decision": "ALLOW",
+  "reasons": [
+    "sharing-scope"
+  ]
+}
+{
+  "user": "U04",
+  "document": "D03",
+  "mode": "baseline",
+  "decision": "ALLOW",
+  "reasons": [
+    "sharing-scope"
+  ]
+}
+{
+  "user": "U03",
+  "document": "D08",
+  "mode": "baseline",
+  "decision": "ALLOW",
+  "reasons": [
+    "sharing-scope"
+  ]
+}
+{
+  "user": "U02",
+  "document": "D11",
+  "mode": "baseline",
+  "decision": "ALLOW",
+  "reasons": [
+    "sharing-scope"
+  ]
+}
+{
+  "user": "U06",
+  "document": "D09",
+  "mode": "baseline",
+  "decision": "ALLOW",
+  "reasons": [
+    "sharing-scope"
+  ]
+}
+{
+  "user": "U05",
+  "document": "D12",
+  "mode": "baseline",
+  "decision": "ALLOW",
+  "reasons": [
+    "sharing-scope"
+  ]
+}

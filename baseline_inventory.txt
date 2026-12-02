@@ -1,0 +1,37 @@
+{
+  "mode": "baseline",
+  "documents": 12,
+  "findings": [
+    {
+      "id": "LABEL-D02",
+      "document_id": "D02",
+      "severity": "HIGH",
+      "issue": "Sensitivity label below classification"
+    },
+    {
+      "id": "SHARE-D02",
+      "document_id": "D02",
+      "severity": "HIGH",
+      "issue": "Over-broad sharing for sensitive document"
+    },
+    {
+      "id": "LABEL-D05",
+      "document_id": "D05",
+      "severity": "HIGH",
+      "issue": "Sensitivity label below classification"
+    },
+    {
+      "id": "SHARE-D05",
+      "document_id": "D05",
+      "severity": "HIGH",
+      "issue": "Over-broad sharing for sensitive document"
+    },
+    {
+      "id": "SHARE-D09",
+      "document_id": "D09",
+      "severity": "HIGH",
+      "issue": "Over-broad sharing for sensitive document"
+    }
+  ],
+  "finding_count": 5
+}
