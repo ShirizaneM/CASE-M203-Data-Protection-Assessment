@@ -1,0 +1,9 @@
+risk_id,risk_description,likelihood_1_to_5,impact_1_to_5,risk_score_impact_x_likelihood,risk_rating,accountable_owner,mitigating_controls
+R01,Confidential scholarship data exposed via public links.,5,5,25,Critical,Data Owner / IT,Apply sensitivity labels and restrict external sharing links.
+R02,External guests can access sensitive internal documents.,4,5,20,Critical,SharePoint Admin,Disable external sharing for sensitive sites; conduct access reviews.
+R03,Finance staff can access sensitive documents without MFA.,4,4,16,High,Identity Admin,Enforce MFA via Conditional Access policies.
+R04,Staff submit sensitive data (PII, codes) to external AI tools.,5,5,25,Critical,AI Governance Lead,Deploy Purview DLP policies to block sensitive prompts in AI tools.
+R05,Highly restricted recovery codes accessible to all staff.,3,5,15,High,IT Security,Restrict access to recovery codes to a specific JIT admin group only.
+R06,Improperly labelled documents bypass DLP rules.,4,4,16,High,Compliance Officer,Implement auto-labelling policies in Purview based on SITs.
+R07,Historical audit events show AI misuse that was not blocked.,5,4,20,Critical,DPO / Audit Team,Investigate the 5 flagged historical events and report if necessary.
+R08,Admins have permanent, unmonitored access to highly restricted data.,3,5,15,High,IT Security,Implement Privileged Identity Management (PIM) for JIT access.

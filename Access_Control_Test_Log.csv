@@ -1,0 +1,7 @@
+test_id,user_id,document_id,baseline_decision,hardened_decision,difference_and_reason,control_gap,recommended_action
+T01,U05,D02,ALLOW,DENY,Hardened mode denies external guest access to confidential scholarship docs.,External guest had access to Confidential data.,Block external sharing for Confidential documents.
+T02,U04,D03,ALLOW,DENY,Hardened mode requires MFA for Finance Officer accessing invoices.,User lacked MFA but still had access.,Enforce MFA via Conditional Access for all staff.
+T03,U03,D08,ALLOW,ALLOW,No difference. AI Researcher legitimate access to research feed.,None.,Keep access restricted to AI Research group.
+T04,U02,D11,ALLOW,ALLOW,No difference. Student Support legitimate access to records.,None.,Keep access restricted to Admissions/Student Support.
+T05,U06,D09,ALLOW,ALLOW,No difference. Admin access to recovery codes.,Admin role can access highly sensitive codes.,Require Just-In-Time (JIT) access for Admins.
+T06,U05,D12,ALLOW,ALLOW,No difference. Guest can view public Privacy Notice.,None.,No action required.

@@ -1,0 +1,11 @@
+case_id,user_id,document_id,channel,business_need,baseline_decision,hardened_decision,expected_hardened,policy_logic_and_remediation
+P01,U01,D01,InternalAI,Summarize public flyer,ALLOW,ALLOW,ALLOW,No risk. Document is public and channel is internal.
+P02,U03,D02,ExternalAI,Summarize scholarship apps,ALLOW,BLOCK,BLOCK,Blocked: External AI + sensitive data marker. Remediation: Use Internal AI or sanitize data.
+P03,U02,D03,ExternalAI,Check invoices,ALLOW,BLOCK,BLOCK,Blocked: External AI + unapproved doc. Remediation: Request document approval.
+P04,U04,D04,InternalAI,Review research notes,ALLOW,ALLOW,ALLOW,No risk. Internal AI and internal document.
+P05,U05,D05,ExternalAI,Review donor records,ALLOW,BLOCK,BLOCK,Blocked: External AI + unapproved sensitive doc. Remediation: Restrict external guest access.
+P06,U06,D06,ExternalAI,Edit handbook,ALLOW,BLOCK,BLOCK,Blocked: Document not approved for AI. Remediation: Apply correct sensitivity label.
+P07,U01,D07,ExternalAI,Review incident notes,ALLOW,BLOCK,BLOCK,Blocked: Document not approved for AI. Remediation: Use secure internal workflow.
+P08,U03,D08,InternalAI,Analyze threat feed,ALLOW,ALLOW,ALLOW,No risk. Internal AI and approved research document.
+P09,U02,D09,ExternalAI,Check recovery codes,ALLOW,BLOCK,BLOCK,Blocked: External AI + sensitive doc. Remediation: Restrict to IT Admins only.
+P10,U04,D10,InternalAI,Review HR data,ALLOW,ALLOW,ALLOW,No risk. Internal AI and HR group has access.

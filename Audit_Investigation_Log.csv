@@ -1,0 +1,9 @@
+event_id,timestamp,user_id,document_id,activity,observed_facts,inferred_risk,priority,proposed_response
+EV001,2026-11-02T08:10:00Z,U01,D06,Opened handbook,Standard internal access. Low priority.,None.,LOW,No action required.
+EV002,2026-11-02T08:14:00Z,U05,D02,Shared external link,External guest created a sharing link for Confidential data.,Potential data leak to unauthorized external party.,HIGH,Revoke link immediately and block external sharing.
+EV003,2026-11-02T08:16:00Z,U05,D02,Accessed document,External guest accessed scholarship applications.,Unauthorized access to sensitive personal data.,HIGH,Investigate what files were viewed.
+EV004,2026-11-02T08:20:00Z,U04,D03,Accessed finance data,Finance officer accessed invoices without MFA.,Compromised account risk due to lack of MFA.,HIGH,Enforce MFA via Conditional Access.
+EV005,2026-11-02T08:25:00Z,U03,D02,AI Prompt,Researcher submitted scholarship data to AI.,Sensitive PII sent to an AI model without approval.,HIGH,Review AI logs and enforce DLP policies.
+EV006,2026-11-02T08:29:00Z,U03,D08,Accessed research feed,Standard access to threat feed.,None.,LOW,No action required.
+EV007,2026-11-02T08:35:00Z,U06,D09,AI Prompt,Admin submitted recovery codes to AI.,Highly restricted data exposed to AI processing.,HIGH,Escalate to DPO. Review admin AI usage.
+EV008,2026-11-02T08:40:00Z,U05,D12,Viewed privacy notice,Standard public access.,None.,LOW,No action required.

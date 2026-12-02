@@ -1,0 +1,16 @@
+
+
+﻿document_id,owner,business_purpose,current_label,proposed_label,sharing_risk,recommended_action,evidence_ref
+document_id,owner,business_purpose,current_label,proposed_label,sharing_risk,recommended_action,evidence_ref
+D01,Marketing,Public,Public,Public,Low,No action required. Keep public.,INV-D01
+D02,Admissions,Scholarship,Unlabelled,Confidential,Critical,Apply Confidential label and remove Anyone link. Restrict to Admissions group.,INV-D02
+D03,Finance,Finance,Confidential,Confidential,Low,Ensure link sharing is limited to Finance group.,INV-D03
+D04,Research,Research,Internal,Internal,Low,Keep restricted to AllStaff.,INV-D04
+D05,Fundraising,Fundraising,Public,Restricted,Critical,Apply Restricted label immediately. Remove External sharing. Restrict to specific fundraising staff.,INV-D05
+D06,Education,Education,Internal,Internal,Low,No action required.,INV-D06
+D07,GRC,Investigation,Restricted,Restricted,Low,Keep restricted to GRC group.,INV-D07
+D08,AI Research,Research,Internal,Internal,Low,Keep restricted to AI Research group.,INV-D08
+D09,IT Identity,Identity,Restricted,Restricted,High,Remove AllStaff sharing. Restrict to IT Admins only via access review.,INV-D09
+D10,HR,HR,Restricted,Restricted,Low,Keep restricted to HR group.,INV-D10
+D11,Admissions,Student Records,Confidential,Confidential,Low,Keep restricted to Admissions and Student Support.,INV-D11
+D12,Legal,Legal,Public,Public,Low,No action required. Keep public.,INV-D12
